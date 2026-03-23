@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 2: Minimal & Clean</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    background: #fafafa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .container {
+    max-width: 520px;
+    width: 100%;
+  }
+  .tag {
+    font-size: 11px;
+    font-weight: 500;
+    color: #999;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 300;
+    color: #111;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+  }
+  h1 span { font-weight: 600; }
+  .subtitle {
+    color: #888;
+    font-size: 15px;
+    font-weight: 400;
+    margin-bottom: 48px;
+  }
+  .progress-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+  .progress-bar {
+    flex: 1;
+    height: 1px;
+    background: #e0e0e0;
+    margin-right: 16px;
+    position: relative;
+  }
+  .progress-bar::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 40%;
+    height: 1px;
+    background: #111;
+  }
+  .progress-text {
+    font-size: 12px;
+    color: #aaa;
+    font-weight: 500;
+  }
+  .question {
+    font-size: 20px;
+    font-weight: 500;
+    color: #111;
+    margin-bottom: 32px;
+    line-height: 1.5;
+  }
+  .option {
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: white;
+  }
+  .option:hover {
+    border-color: #111;
+    background: #fafafa;
+  }
+  .option-letter {
+    color: #bbb;
+    font-weight: 500;
+    margin-right: 12px;
+    font-size: 13px;
+  }
+  .label {
+    text-align: center;
+    margin-top: 48px;
+    color: #ccc;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="tag">Style 2 Preview</div>
+  <h1>What's your <span>coffee</span> personality?</h1>
+  <p class="subtitle">A few questions. One perfect brew.</p>
+  <div class="progress-row">
+    <div class="progress-bar"></div>
+    <span class="progress-text">2 of 5</span>
+  </div>
+  <div class="question">You find a mysterious door in your house you've never noticed. What do you do?</div>
+  <div class="option"><span class="option-letter">A</span> Kick it open immediately</div>
+  <div class="option"><span class="option-letter">B</span> Examine the handle and hinges first</div>
+  <div class="option"><span class="option-letter">C</span> Call a friend to come check it out with you</div>
+  <div class="option"><span class="option-letter">D</span> Grab a snack first, then investigate</div>
+  <p class="label">MINIMAL & CLEAN</p>
+</div>
+</body>
+</html>

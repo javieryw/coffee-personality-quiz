@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 4: Warm & Cozy</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #f9f3eb 0%, #f0e6d6 50%, #e8dac8 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .container {
+    max-width: 540px;
+    width: 100%;
+  }
+  .tag {
+    font-size: 11px;
+    font-weight: 600;
+    color: #b8956a;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  h1 {
+    font-family: 'Lora', serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: #3d2c1e;
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+  .subtitle {
+    color: #8b7355;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 36px;
+  }
+  .card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: 0 8px 32px rgba(139, 115, 85, 0.1);
+    border: 1px solid rgba(255,255,255,0.5);
+  }
+  .progress {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 28px;
+  }
+  .progress span {
+    height: 4px;
+    flex: 1;
+    border-radius: 2px;
+    background: #e5d9ca;
+  }
+  .progress span.active {
+    background: linear-gradient(90deg, #b8956a, #d4a96a);
+  }
+  .question {
+    font-family: 'Lora', serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: #3d2c1e;
+    margin-bottom: 26px;
+    line-height: 1.5;
+  }
+  .option {
+    background: rgba(255,255,255,0.6);
+    border: 1px solid #e0d2c0;
+    border-radius: 14px;
+    padding: 16px 22px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #5a4635;
+    cursor: pointer;
+    transition: all 0.25s;
+  }
+  .option:hover {
+    background: rgba(184, 149, 106, 0.12);
+    border-color: #b8956a;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(139, 115, 85, 0.1);
+  }
+  .option .icon {
+    margin-right: 10px;
+  }
+  .footer {
+    text-align: center;
+    margin-top: 28px;
+    color: #c4ac8d;
+    font-size: 13px;
+  }
+  .label {
+    text-align: center;
+    margin-top: 24px;
+    color: #c4ac8d;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="tag">Style 4 Preview</div>
+  <h1>What's Your Coffee Personality?</h1>
+  <p class="subtitle">Cozy up and discover your perfect brew.</p>
+  <div class="card">
+    <div class="progress">
+      <span class="active"></span>
+      <span class="active"></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div class="question">You find a mysterious door in your house you've never noticed. What do you do?</div>
+    <div class="option"><span class="icon">&#9758;</span> Kick it open immediately</div>
+    <div class="option"><span class="icon">&#9755;</span> Examine the handle and hinges first</div>
+    <div class="option"><span class="icon">&#9758;</span> Call a friend to come check it out with you</div>
+    <div class="option"><span class="icon">&#9755;</span> Grab a snack first, then investigate</div>
+  </div>
+  <p class="label">WARM & COZY</p>
+</div>
+</body>
+</html>
